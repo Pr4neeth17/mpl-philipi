@@ -4,12 +4,13 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "mlplab"
-version = "1.0.0"
+version = "1.1.0"
 description = "The 8 MLP lab programs (regression, classification, digits) available offline"
 requires-python = ">=3.8"
 
 [project.scripts]
 mlplab = "mlplab:main"
+mlp = "mlplab:main"
 
 [tool.setuptools]
 packages = ["mlplab"]
