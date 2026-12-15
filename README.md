@@ -1,13 +1,13 @@
-# mlplab
-
-The 8 MLP lab programs with a menu.
+# mlab
 
 Install:
 
     pip install https://github.com/Pr4neeth17/mpl-philipi/archive/main.zip
 
-Open the menu:
+Use in Python or Jupyter:
 
-    mlp
+    from mlab import mlp
+    mlp(1)     # prints program 1
+    mlp()      # menu
 
-If `mlp` is not recognised, use `python -m mlplab`.
+Terminal: `mlp`, `mlp 3`, or `python -m mlab 3`.
